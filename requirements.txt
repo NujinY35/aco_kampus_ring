@@ -1,0 +1,9 @@
+# Senaryo 7 - Kampüs Ring Otobüsü Rota Optimizasyonu (ACO)
+# Veri kaynağı: OpenStreetMap (Nominatim + OSRM) - API anahtarı gerekmez
+streamlit>=1.32
+streamlit-folium>=0.20
+folium>=0.15
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+requests>=2.31

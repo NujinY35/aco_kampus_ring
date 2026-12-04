@@ -1,0 +1,25 @@
+# ---- Gizli bilgiler (ASLA repoya gönderilmez) ----
+# Bu proje OpenStreetMap kullandığı için API anahtarı gerektirmez; yine de
+# ileride bir anahtar eklenirse yanlışlıkla repoya gitmesin diye koruma altında.
+.env
+.env.*
+.streamlit/secrets.toml
+*.key
+credentials.json
+
+# ---- Üretilen çıktılar ----
+figure/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ---- İşletim sistemi / editör ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
